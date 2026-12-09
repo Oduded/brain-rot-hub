@@ -1,0 +1,22 @@
+{
+  "name": "brain-rot-hub",
+  "productName": "Brain Rot Hub",
+  "version": "0.1.0",
+  "description": "Pusat hiburan untuk monitor potret: YouTube, WhatsApp, Telegram, X, kontrol Spotify dan jalur audio per aplikasi.",
+  "main": "main.js",
+  "private": true,
+  "license": "MIT",
+  "author": "Oduded",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Oduded/brain-rot-hub.git"
+  },
+  "keywords": ["electron", "windows", "audio", "spotify", "youtube", "portrait-monitor"],
+  "scripts": {
+    "start": "electron .",
+    "install-app": "powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1"
+  },
+  "devDependencies": {
+    "electron": "44.12.2"
+  }
+}
