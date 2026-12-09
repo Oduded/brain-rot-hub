@@ -9,6 +9,10 @@
   plus kontrol Spotify dan pengatur jalur audio per aplikasi, tanpa membuka Sound Settings Windows.
 </p>
 
+<p align="center">
+  <a href="https://github.com/Oduded/brain-rot-hub/releases/latest"><img src="https://img.shields.io/badge/Download-Windows%20Setup.exe-2ea043?style=for-the-badge&logo=windows&logoColor=white" alt="Download untuk Windows"></a>
+</p>
+
 <p align="center"><i>English summary at the bottom.</i></p>
 
 ---
@@ -22,12 +26,17 @@
 - **Jalur audio per panel** (ikon 🎧 di tiap panel): misalnya YouTube ke speaker, WhatsApp ke monitor.
 - Login tiap situs tersimpan. Otomatis terbuka di monitor potret kalau ada.
 
-## Persyaratan
+## Download (cara paling mudah)
 
-- Windows 10 atau 11
-- [Node.js](https://nodejs.org) 18 ke atas
+1. Buka [halaman Releases](https://github.com/Oduded/brain-rot-hub/releases/latest), lalu download **`Brain-Rot-Hub-Setup-x.x.x.exe`**.
+2. Jalankan file tersebut dan ikuti langkahnya. Shortcut dibuat di Desktop dan Start Menu.
+3. Kalau muncul **"Windows protected your PC"**, klik **More info**, lalu **Run anyway**. Peringatan ini muncul karena installer belum ditandatangani secara digital.
 
-## Cara pasang
+Hanya untuk Windows 10 atau 11. Tidak perlu Node.js.
+
+## Pasang dari kode sumber (untuk developer)
+
+Butuh Windows 10/11 dan [Node.js](https://nodejs.org) 18 ke atas.
 
 ```powershell
 git clone https://github.com/Oduded/brain-rot-hub.git
@@ -50,6 +59,8 @@ Untuk mencoba tanpa memasang: `npm start`.
 | Audio Windows dan kontrol media | [`helper/helper.ps1`](helper/helper.ps1) |
 
 Setelah mengubah kode, jalankan `npm run install-app` lagi untuk memperbarui aplikasi yang terpasang.
+
+Untuk membuat installer baru: naikkan `version` di `package.json`, lalu buka tab **Actions**, pilih **Build Setup.exe**, dan klik **Run workflow**. `Setup.exe` akan muncul otomatis di Releases. Bisa juga dibuat di PC sendiri dengan `npm run dist` (hasilnya di folder `dist`).
 
 ## Cara kerjanya
 
@@ -74,6 +85,10 @@ Setelah mengubah kode, jalankan `npm run install-app` lagi untuk memperbarui apl
 ## English summary
 
 **Brain Rot Hub** is a Windows desktop app (Electron) for a portrait second monitor. It stacks 2–3 web panels (YouTube, WhatsApp Web, Telegram Web, X, or any site you add), shows a now-playing bar that controls Spotify or any Windows media source, and lets you route audio per app or per panel to a different output device without opening Windows Sound Settings.
+
+**Download:** grab `Brain-Rot-Hub-Setup-x.x.x.exe` from the [latest release](https://github.com/Oduded/brain-rot-hub/releases/latest) (Windows 10/11, no Node.js needed). SmartScreen may warn because the installer is unsigned: click *More info* → *Run anyway*.
+
+From source:
 
 ```powershell
 npm install
